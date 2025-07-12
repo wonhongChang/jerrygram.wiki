@@ -1,1 +1,1 @@
-Welcome to the jerrygram wiki!
+- [Initial Setup Checklist](Initial-Setup-Checklist)
