@@ -8,7 +8,7 @@ Welcome to the documentation for **Jerrygram**, a full-stack Instagram clone pro
 
 ### 📦 Architecture & Structure
 
-* [[Backend Structure](https://chatgpt.com/c/Backend-Structure)](Backend-Structure) — ASP.NET Core project layout and layer responsibilities
+* [[Backend Structure](https://github.com/wonhongChang/jerrygram/wiki/Backend-Structure)](Backend-Structure) — ASP.NET Core project layout and layer responsibilities
 * [[Frontend Structure](https://chatgpt.com/c/Frontend-Structure)](Frontend-Structure) *(planned)*
 * [[Mobile Architecture](https://chatgpt.com/c/Mobile-Architecture)](Mobile-Architecture) *(planned)*
 
