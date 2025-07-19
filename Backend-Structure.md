@@ -4,15 +4,17 @@
 <p>This page explains the folder structure and architectural decisions for the ASP.NET Core backend project of Jerrygram.</p>
 <h2>📂 Folder Overview</h2>
 <pre><code>Jerrygram.Api/
-├── Controllers/       # API endpoints (UserController, PostController, etc)
-├── Models/            # Database entities (User, Post, Comment, etc)
-├── Dtos/              # Data Transfer Objects for requests and responses
-├── Services/          # Business logic layer (interfaces and implementations)
-├── Repositories/      # Data access layer (interfaces and implementations)
-├── Data/              # EF Core DbContext, migrations, and seed configuration
-├── Middleware/        # JWT authentication, exception handling, etc
-├── Helpers/           # Utility classes (hashing, token helpers, etc)
-└── appsettings.json   # Application configuration
+├── Controllers/          # API endpoints (UserController, PostController, etc)
+├── Models/               # Database entities (User, Post, Comment, etc)
+├── Dtos/                 # Request/response DTOs
+├── Services/             # Business logic (BlobService, JwtService, etc)
+├── Interfaces/           # Interface definitions for services
+├── Data/                 # AppDbContext, Migrations, Seed logic
+├── Configurations/       # JWT, appsettings models
+├── Extensions/           # Startup extension methods (DI, middleware setup)
+├── Middleware/           # Custom middleware (error handling, JWT auth)
+├── Helpers/              # Utility functions (e.g. hash, token)
+└── appsettings.json      # Environment configuration
 </code></pre>
 <h2>🧱 Layered Responsibility</h2>
 
