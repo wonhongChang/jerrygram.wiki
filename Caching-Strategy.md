@@ -5,22 +5,22 @@ Jerrygram implements a multi-layered caching strategy to optimize performance ac
 
 ### Caching Layers
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│                    Application Layer                            │
-├─────────────────────────────────────────────────────────────────┤
-│  ASP.NET Core Backend        │  Node.js Recommendation Service  │
-│  ┌─────────────────────────┐  │  ┌────────────────────────────┐ │
-│  │    IMemoryCache         │  │  │     In-Memory Cache        │ │
-│  │   - Posts               │  │  │   - OpenAI Embeddings      │ │
-│  │   - User Profiles       │  │  │   - Similarity Results     │ │
-│  │   - Search Results      │  │  │   - Auto-cleanup           │ │
-│  └─────────────────────────┘  │  └────────────────────────────┘ │
-└─────────────────────────────────────────────────────────────────┘
-                              │
-                    ┌─────────▼─────────┐
-                    │   PostgreSQL      │
-                    │   (Persistent)    │
-                    └───────────────────┘
+┌──────────────────────────────────────────────────────────────────┐
+│                    Application Layer                             │
+├──────────────────────────────────────────────────────────────────┤
+│  ASP.NET Core Backend         │  Node.js Recommendation Service  │
+│  ┌─────────────────────────┐  │  ┌────────────────────────────┐  │
+│  │    IMemoryCache         │  │  │     In-Memory Cache        │  │
+│  │   - Posts               │  │  │   - OpenAI Embeddings      │  │
+│  │   - User Profiles       │  │  │   - Similarity Results     │  │
+│  │   - Search Results      │  │  │   - Auto-cleanup           │  │
+│  └─────────────────────────┘  │  └────────────────────────────┘  │
+└──────────────────────────────────────────────────────────────────┘
+                                │
+                      ┌─────────▼─────────┐
+                      │   PostgreSQL      │
+                      │   (Persistent)    │
+                      └───────────────────┘
 ```
 
 ## ASP.NET Core Backend Caching
