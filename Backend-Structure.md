@@ -1,5 +1,3 @@
-# Backend Structure
-
 ## Overview
 Jerrygram backend is built using **Clean Architecture** principles with **CQRS (Command Query Responsibility Segregation)** pattern, implemented in ASP.NET Core 8. The architecture emphasizes separation of concerns, testability, and maintainability while providing high-performance caching and scalable microservices integration.
 
