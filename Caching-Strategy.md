@@ -314,7 +314,7 @@ private Task InvalidateUserAutocompleteCaches(string username)
 ```bash
 # Redis connection for Node.js service
 REDIS_URL=redis://localhost:6379
-REDIS_PASSWORD=jerry1234
+REDIS_PASSWORD=your-radis-passwork
 USE_REDIS_CACHE=true
 ENABLE_CACHE=true
 CACHE_EXPIRY=3600
