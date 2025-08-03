@@ -22,15 +22,15 @@ This document provides a **production-ready implementation guide** for adding Ka
 ┌─────────────────────────────────────────────────────────────┐
 │                   Current Stack                             │
 ├─────────────────────────────────────────────────────────────┤
-│              ASP.NET Core 8.0 Web API                      │
+│                 ASP.NET Core 8.0 Web API                    │
 │                           ↓                                 │
-│              Entity Framework Core + PostgreSQL            │
+│             Entity Framework Core + PostgreSQL              │
 │                           ↓                                 │
-│                   Elasticsearch (Search)                   │
+│                   Elasticsearch (Search)                    │
 │                           ↓                                 │
-│                      Redis (Cache)                         │
+│                      Redis (Cache)                          │
 │                           ↓                                 │
-│                 Azure Blob Storage (Files)                 │
+│                 Azure Blob Storage (Files)                  │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -38,7 +38,7 @@ This document provides a **production-ready implementation guide** for adding Ka
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│               Enhanced Analytics Stack                       │
+│               Enhanced Analytics Stack                      │
 ├─────────────────────────────────────────────────────────────┤
 │                          Kibana                             │
 │            (Analytics + Popular Search Trends)              │
@@ -51,12 +51,12 @@ This document provides a **production-ready implementation guide** for adding Ka
 │                       ↑         ↑                           │
 │   ┌─────────────────────────────────────────────────────┐   │
 │   │                 Apache Kafka                        │   │
-│   │    Topics: search-events, user-events, post-events │   │
+│   │    Topics: search-events, user-events, post-events  │   │
 │   └─────────────────────────────────────────────────────┘   │
 │                            ↑                                │
 │   ┌─────────────────────────────────────────────────────┐   │
 │   │              ASP.NET Core Backend                   │   │
-│   │         ✅ Existing Controllers (Minimal Changes)   │   │
+│   │        Existing Controllers (Minimal Changes)       │   │
 │   │         ↓ Event Publishing    ↓ File Logging        │   │
 │   │    IEventService → Kafka   Serilog → JSON Files     │   │
 │   └─────────────────────────────────────────────────────┘   │
